@@ -1,6 +1,6 @@
 ---
 title: "Mohammad Rajin Hasan"
-role: "MUCEP Undergraduate Student, Memorial University"
+role: "MUCEP Undergraduate Student, Memorial University (2026)"
 user_groups: ["Former Lab Members"]
 weight: 14
 photo: "images/team/mohammad-rajin-hasan.jpg"
