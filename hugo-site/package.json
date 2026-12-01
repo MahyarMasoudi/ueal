@@ -1,0 +1,9 @@
+{
+  "name": "ueal-site",
+  "private": true,
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1",
+    "@tailwindcss/typography": "^0.5.20",
+    "pagefind": "^1.5"
+  }
+}

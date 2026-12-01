@@ -1,0 +1,13 @@
+{{- with resources.Get "css/custom.css" -}}
+{{- $css := . | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- end -}}
+{{- partial "scholarly_metadata.html" . -}}
+{{- if site.Params.mysite.discovery -}}
+<meta name="generator" content="GaryKing.org/mysite">
+{{- if .IsHome }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "Person" "name" "Mahyar Masoudi" "jobTitle" "Assistant Professor" "affiliation" (dict "@type" "CollegeOrUniversity" "name" "Memorial University") "url" site.BaseURL "sameAs" (slice "https://scholar.google.com.sg/citations?user=TksQvPAAAAAJ" "https://www.linkedin.com/in/mahyar-masoudi-4a594611a/") "isBasedOn" "https://gking.harvard.edu/mysite" | jsonify | safeJS }}
+</script>
+{{- end }}
+{{- end -}}

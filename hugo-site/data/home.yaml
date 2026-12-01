@@ -1,0 +1,46 @@
+# Homepage text. "intro" was approved in the intake form (2026-12-01).
+# "mission" and "culture" are copied word for word from the old Wix homepage (2026-12-01).
+# SSHRC logo: approved in principle; add it here once Mahyar supplies the logo file.
+intro: The Urban Ecology & Analytics Lab is in the Department of Geography at Memorial University in St. John's, Newfoundland and Labrador. Led by Dr. Mahyar Masoudi, the lab studies how green and blue infrastructure can make cities cooler, healthier, more resilient and more equitable. It pays special attention to small and medium-sized cities, which research often overlooks. The lab uses remote sensing, GIS, spatial statistics and machine learning to produce evidence that planners and policy makers can use.
+mission: 'While the dual forces of urbanization and climate change are increasingly pressuring infrastructure and people’s well-being in cities worldwide—through impacts such as elevated temperatures, air pollution, and flooding—we at the Urban Ecology & Analytics Lab, led by Dr. Mahyar Masoudi, believe that much of today’s urban vulnerability stems from how cities have been built in the past. We also believe that a better future is possible through the generation of robust, evidence-based knowledge to inform urban policy-making, planning, and design. We envision future cities that are sustainable, liveable, resilient, and equitable—places where people do not merely survive environmental challenges, but thrive in healthy urban environments.
+
+
+  To realize this vision, we study cities through the lenses of urban ecology and complex systems theory, viewing them as complex, adaptive social–ecological–technological systems. Our work examines how interactions among these components shape spatial patterns and, in turn, influence environmental, ecological, and well-being outcomes.
+
+
+  Our research places particular emphasis on the role of green and blue infrastructure and the benefits they provide, as well as small and medium-sized cities to address the current bias toward large cities.
+
+
+  To examine these dynamics, we employ spatially explicit methods—including remote sensing, GIS, and spatial statistics—alongside hybrid modelling approaches that integrate process-based understanding with machine learning and deep learning, with the broader goal of producing generalizable knowledge transferable across diverse urban contexts.
+
+
+  If you share our belief that cities can—and must—be transformed, and if the lab values outlined below resonate with you, we encourage you to reach out and explore opportunities to work with us.'
+culture:
+- title: 1. Lifelong Learning and Resilience
+  text: We are committed to lifelong learning and embrace challenges, setbacks, and uncertainty as integral parts of the research process, viewing them as opportunities for growth, reflection, and deeper understanding.
+- title: 2. Science as a Public Good
+  text: We believe that scientific knowledge belongs to society. Therefore, we are committed to sharing our research through a range of approaches, including but not limited to scholarly outlets, community engagement, and collaboration with practitioners.
+- title: 3. Collaboration over Competition
+  text: We foster an open and collaborative lab environment where resources, knowledge, and skills are shared and mutual growth is actively supported. We value collaboration over competition and encourage continual self-improvement—both as scientists and as members of society.
+- title: 4. Rigour and Research Ethics
+  text: We are committed to the highest standards of rigour and ethics in our research. We recognize that meaningful, responsible, and impactful science requires time, care, and sustained effort.
+- title: 5. Egalitarianism and Diversity
+  text: We are an egalitarian lab where ideas matter regardless of formal roles or personal backgrounds. Diverse lived experiences are welcomed and valued, strengthening our science and enriching our perspectives.
+- title: 6. Critical, Respectful Discourse
+  text: We believe that intellectual progress depends on open and critical discussion. Everyone has both the right and the responsibility to question assumptions and contribute ideas—including and particularly dissenting ones—within a culture of respect and kindness.
+- title: 7. Community and Well-being
+  text: We view the lab as a community and place a high priority on the well-being of its members. While we are passionate about science, we believe that excellence should never come at the expense of personal or collective well-being.
+- title: 8. Fair Compensation
+  text: We believe in fair compensation for contributions. Accordingly, we only accept students and research personnel when funding is available to provide appropriate payment.
+- title: 9. Reflection and Adaptation
+  text: As scientists, we remain open to revising our views as new evidence emerges. The same reflective and critical mindset applies to our guiding principles, which are co-developed and continuously refined as we move forward.
+sponsors:
+- name: Zulip
+  url: https://zulip.com
+  file: zulip.png
+- name: Memorial University
+  url: https://www.mun.ca
+  file: memorial-university.png
+- name: NSERC
+  url: https://www.nserc-crsng.gc.ca
+  file: nserc.png

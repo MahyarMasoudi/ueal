@@ -1,0 +1,19 @@
+{{- if and (eq .Type "publication") .IsPage -}}
+<meta name="citation_title" content="{{ .Title }}">
+{{- range .Params.authors }}{{ if ne . "et al." }}
+<meta name="citation_author" content="{{ . }}">{{ end }}{{ end }}
+<meta name="citation_publication_date" content="{{ .Date.Format "2006" }}">
+{{- with .Params.publication }}
+<meta name="citation_journal_title" content="{{ index (split . ",") 0 }}">{{ end }}
+{{- with .Params.doi }}
+<meta name="citation_doi" content="{{ . }}">{{ end }}
+{{- $type := cond (in .Params.publication_types "software") "SoftwareSourceCode" "ScholarlyArticle" }}
+{{- $authors := slice }}{{ range .Params.authors }}{{ if ne . "et al." }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}{{ end }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" $type "headline" .Title "name" .Title "author" $authors "datePublished" (.Date.Format "2006") "isPartOf" (.Params.publication | default "") "identifier" (printf "https://doi.org/%s" .Params.doi) "url" .Permalink | jsonify | safeJS }}
+</script>
+{{- else if and (eq .Type "news") .IsPage -}}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "CreativeWork" "name" .Title "url" .Permalink | jsonify | safeJS }}
+</script>
+{{- end -}}

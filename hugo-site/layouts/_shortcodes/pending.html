@@ -1,0 +1,6 @@
+{{- /* Visible placeholder for text that must be copied word for word from the old site. Remove before publishing. */ -}}
+<div class="pending" role="note">
+  <p class="pending-label">Text to copy from the current site</p>
+  <div>{{ .Inner | markdownify }}</div>
+  {{ with .Get "source" }}<p class="pending-src">Source: <a href="{{ . }}">{{ . }}</a></p>{{ end }}
+</div>

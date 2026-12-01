@@ -1,0 +1,23 @@
+{{- /* See Also: score other publications by shared tags (+2) and shared title words (+2). Threshold 4, cap 8. */ -}}
+{{- $cur := . -}}
+{{- $stop := slice "the" "and" "for" "with" "from" "into" "using" "their" "on" "of" "in" "a" "an" "to" "its" "has" -}}
+{{- $tok := slice }}{{ range split (lower (replaceRE "[^A-Za-z0-9 ]" " " .Title)) " " }}{{ if and (ge (len .) 3) (not (in $stop .)) }}{{ $tok = $tok | append . }}{{ end }}{{ end -}}
+{{- $scored := slice -}}
+{{- range where site.RegularPages "Type" "publication" -}}
+  {{- if ne .Permalink $cur.Permalink -}}
+    {{- $s := 0 -}}
+    {{- range .Params.tags }}{{ if in $cur.Params.tags . }}{{ $s = add $s 2 }}{{ end }}{{ end -}}
+    {{- range split (lower (replaceRE "[^A-Za-z0-9 ]" " " .Title)) " " }}{{ if in $tok . }}{{ $s = add $s 2 }}{{ end }}{{ end -}}
+    {{- if ge $s 4 }}{{ $scored = $scored | append (dict "p" . "s" $s "y" (.Date.Format "2006")) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $scored -}}
+<section class="gk-see-also" aria-labelledby="see-also">
+  <h2 id="see-also">See also</h2>
+  <ul>
+  {{- range first 8 (sort (sort . "y" "desc") "s" "desc") }}
+    <li><span class="lbl">[{{ if in .p.Params.publication_types "software" }}Software{{ else }}Paper{{ end }}]</span><a href="{{ .p.RelPermalink }}">{{ .p.Title }}</a> ({{ .y }})</li>
+  {{- end }}
+  </ul>
+</section>
+{{- end -}}

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<a class="skip-link" href="#main">Skip to content</a>
+<main data-pagefind-body id="main" class="wrap narrow">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="page-sub">{{ with .Params.date_display }}{{ . }}{{ else }}{{ .Date.Format "2 January 2006" }}{{ end }}{{ with .Params.author }} · {{ . }}{{ end }}</p>
+  <div class="prose">{{ .Content }}</div>
+  {{ with .Params.tags }}<p>{{ range . }}<span class="tag" style="margin-left:0;margin-right:0.4rem">{{ . }}</span>{{ end }}</p>{{ end }}
+</main>
+{{ end }}

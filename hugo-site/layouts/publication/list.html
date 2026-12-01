@@ -1,0 +1,79 @@
+{{ define "main" }}
+<a class="skip-link" href="#main">Skip to content</a>
+<main data-pagefind-body id="main" class="wrap">
+  <h1 class="page-title">Publications</h1>
+  {{ $pubs := (where site.RegularPages "Type" "publication").ByDate.Reverse }}
+  {{ $years := slice }}{{ range $pubs }}{{ $years = $years | append (.Date.Format "2006") }}{{ end }}
+  {{ $years = $years | uniq }}
+  <div class="tab-strip" role="tablist">
+    <button class="tab-btn" role="tab" data-tab="all" aria-selected="true">All</button>
+    <button class="tab-btn" role="tab" data-tab="articles" aria-selected="false">Journal Articles</button>
+    <button class="tab-btn" role="tab" data-tab="other" aria-selected="false">Other Publications</button>
+  </div>
+  <div class="pub-layout">
+    <aside class="pub-sidebar" aria-label="Filter publications">
+      <label for="pub-q">Search</label>
+      <input id="pub-q" type="search" placeholder="Title, author, journal">
+      <label for="pub-sort">Sort</label>
+      <select id="pub-sort">
+        <option value="new">Newest</option><option value="old">Oldest</option>
+        <option value="az">Title A–Z</option><option value="za">Title Z–A</option>
+      </select>
+      <span class="sr-only" id="yr-l">Year</span>
+      <label aria-hidden="true">Year</label>
+      <div class="years" role="group" aria-labelledby="yr-l">
+        {{ range $years }}<div><input type="checkbox" class="yr" id="y{{ . }}" value="{{ . }}"><label for="y{{ . }}" style="margin:0;font-weight:400">{{ . }}</label></div>{{ end }}
+      </div>
+      <button type="button" id="pub-reset">Reset</button>
+      <button type="button" id="pub-bib">Export BibTeX</button>
+    </aside>
+    <div>
+      <p class="pub-count" id="pub-count" aria-live="polite"></p>
+      <div id="pub-list">
+      {{ range $i, $p := $pubs }}
+        {{ $tab := cond (in .Params.publication_types "journal_article") "articles" "other" }}
+        <article class="pub-list-item" data-tab="{{ $tab }}" data-year="{{ .Date.Format "2006" }}" data-i="{{ $i }}" data-title="{{ lower .Title }}"
+          data-bib="@article{ {{- replace .File.ContentBaseName "-" "_" -}}, title={ {{- .Title -}} }, author={ {{- delimit (complement (slice "et al.") .Params.authors) " and " -}} }, journal={ {{- index (split .Params.publication ",") 0 -}} }, year={ {{- .Date.Format "2006" -}} }, doi={ {{- .Params.doi -}} } }">
+          <div class="t"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+          <div class="meta">{{ delimit .Params.authors ", " }} ({{ .Date.Format "2006" }}). <em>{{ .Params.publication }}</em>.</div>
+          <div class="lnk">{{ range .Params.links }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
+        </article>
+      {{ end }}
+      </div>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  var items = Array.prototype.slice.call(document.querySelectorAll('#pub-list .pub-list-item'));
+  var list = document.getElementById('pub-list'), q = document.getElementById('pub-q'), sort = document.getElementById('pub-sort');
+  var yrs = Array.prototype.slice.call(document.querySelectorAll('.yr')), tabs = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+  var count = document.getElementById('pub-count'), tab = 'all';
+  function apply() {
+    var term = q.value.trim().toLowerCase(), ys = yrs.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }), n = 0;
+    var s = items.slice();
+    s.sort(function (a, b) {
+      if (sort.value === 'old') return b.dataset.i - a.dataset.i;
+      if (sort.value === 'az') return a.dataset.title.localeCompare(b.dataset.title);
+      if (sort.value === 'za') return b.dataset.title.localeCompare(a.dataset.title);
+      return a.dataset.i - b.dataset.i;
+    });
+    s.forEach(function (el) {
+      var ok = (tab === 'all' || el.dataset.tab === tab) && (!ys.length || ys.indexOf(el.dataset.year) > -1) && (!term || el.textContent.toLowerCase().indexOf(term) > -1);
+      el.hidden = !ok; if (ok) n++; list.appendChild(el);
+    });
+    count.textContent = n + ' of ' + items.length + ' results';
+  }
+  function setTab(t) { tab = t; tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t ? 'true' : 'false'); }); history.replaceState(null, '', t === 'all' ? location.pathname : '#' + t); apply(); }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { setTab(b.dataset.tab); }); });
+  q.addEventListener('input', apply); sort.addEventListener('change', apply);
+  yrs.forEach(function (c) { c.addEventListener('change', apply); });
+  document.getElementById('pub-reset').addEventListener('click', function () { q.value = ''; sort.value = 'new'; yrs.forEach(function (c) { c.checked = false; }); setTab('all'); });
+  document.getElementById('pub-bib').addEventListener('click', function () {
+    var txt = items.filter(function (e) { return !e.hidden; }).map(function (e) { return e.dataset.bib; }).join('\n\n');
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain' })); a.download = 'publications.bib'; a.click();
+  });
+  var h = location.hash.replace('#', ''); setTab(['articles', 'other'].indexOf(h) > -1 ? h : 'all');
+})();
+</script>
+{{ end }}

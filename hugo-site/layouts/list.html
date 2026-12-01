@@ -1,0 +1,19 @@
+{{ define "main" }}
+<a class="skip-link" href="#main">Skip to content</a>
+<main data-pagefind-body id="main" class="wrap narrow">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Params.subtitle }}<p class="page-sub">{{ . }}</p>{{ end }}
+  {{ with .Params.photo }}
+    {{ if fileExists (printf "static/%s" .) }}
+      <img src="{{ . | relURL }}" width="240" height="240" alt="{{ $.Params.photo_alt | default $.Title }}" style="border-radius:12px;margin-bottom:1.5rem;object-fit:cover">
+    {{ end }}
+  {{ end }}
+  <div class="prose">{{ .Content }}</div>
+  {{ if eq .Section "blog" }}
+    {{ range .Pages.ByDate.Reverse }}
+      <article class="news-item"><div class="news-date">{{ .Date.Format "2 January 2006" }}</div>
+      <h2 style="font-size:1.2rem;font-weight:700"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2></article>
+    {{ end }}
+  {{ end }}
+</main>
+{{ end }}

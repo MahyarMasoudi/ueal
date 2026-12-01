@@ -1,0 +1,13 @@
+{{ define "main" }}
+<a class="skip-link" href="#main">Skip to content</a>
+<main data-pagefind-body id="main" class="wrap narrow">
+  <h1 class="page-title">News</h1>
+  {{ range .Pages.ByDate.Reverse }}
+  <article class="news-item">
+    <div class="news-date">{{ with .Params.date_display }}{{ . }}{{ else }}{{ .Date.Format "January 2006" }}{{ end }}{{ range .Params.tags }}<span class="tag">{{ . }}</span>{{ end }}</div>
+    <h2 style="font-size:1.15rem;font-weight:700;margin:0.2rem 0 0.4rem"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <div class="prose">{{ .Content }}</div>
+  </article>
+  {{ end }}
+</main>
+{{ end }}

@@ -1,0 +1,14 @@
+# Urban Ecology & Analytics Lab
+
+The Urban Ecology & Analytics Lab is in the Department of Geography at Memorial University, St. John's, Newfoundland and Labrador, Canada. It is led by Dr. Mahyar Masoudi, Assistant Professor.
+
+Research areas: urban green and blue infrastructure and ecosystem services; well-being; environmental justice; urban climate and heat mitigation; knowledge mobilization; remote sensing, GIS, spatial statistics and machine learning.
+
+Key pages:
+- Team: https://mahyarmasoudi.github.io/ueal/authors/
+- Research themes: https://mahyarmasoudi.github.io/ueal/research/
+- Publications: https://mahyarmasoudi.github.io/ueal/publication/
+- Teaching: https://mahyarmasoudi.github.io/ueal/teaching/
+- Research opportunities: https://mahyarmasoudi.github.io/ueal/opportunities/
+- News: https://mahyarmasoudi.github.io/ueal/news/
+- Contact: https://mahyarmasoudi.github.io/ueal/contact/

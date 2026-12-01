@@ -1,0 +1,61 @@
+{{ define "main" }}
+<a class="skip-link" href="#main">Skip to content</a>
+<section class="hero">
+  <div class="wrap narrow hero-inner">
+    {{ if fileExists "static/images/logos/lab-logo.png" }}
+      <img class="hero-logo" src="{{ "images/logos/lab-logo.png" | relURL }}" width="160" height="160" alt="Urban Ecology &amp; Analytics Lab logo">
+    {{ end }}
+    <div>
+      <h1>Urban Ecology &amp; Analytics Lab</h1>
+      <p>{{ site.Data.home.intro }}</p>
+    </div>
+  </div>
+</section>
+<main data-pagefind-body id="main" class="wrap narrow prose">
+  {{ .Content }}
+
+  <h2 class="section-heading" id="mission">Our mission and approach</h2>
+  {{ with site.Data.home.mission }}{{ . | markdownify }}{{ else }}
+  <div class="pending" role="note"><p class="pending-label">Text to copy from the current site</p>
+  <p>The mission, the approach and the invitation to get in touch go here, word for word, from the current homepage.</p>
+  <p class="pending-src">Source: <a href="https://mahyarmasoudi.wixsite.com/researchlab">https://mahyarmasoudi.wixsite.com/researchlab</a></p></div>
+  {{ end }}
+
+  <h2 class="section-heading" id="lab-culture">Lab Culture</h2>
+  {{ with site.Data.home.culture }}
+  <ol class="principles">
+    {{ range . }}<li class="card"><h3>{{ .title }}</h3><div>{{ .text | markdownify }}</div></li>{{ end }}
+  </ol>
+  {{ else }}
+  <div class="pending" role="note"><p class="pending-label">Text to copy from the current site</p>
+  <p>The nine Lab Culture principles go here, word for word, from the current homepage.</p></div>
+  {{ end }}
+
+  <h2 class="section-heading" id="research-areas">Research themes</h2>
+  <p>Read about the lab's <a href="{{ "research/" | relURL }}">research themes</a>.</p>
+
+  <h2 class="section-heading" id="recent-publications">Recent publications</h2>
+  {{ range first 3 (where site.RegularPages "Type" "publication").ByDate.Reverse }}
+    {{ partial "pub_row.html" . }}
+  {{ end }}
+  <p><a href="{{ "publication/" | relURL }}">All publications</a></p>
+
+  <h2 class="section-heading" id="news">Latest news</h2>
+  {{ range first 3 (where site.RegularPages "Type" "news").ByDate.Reverse }}
+    {{ partial "news_row.html" . }}
+  {{ end }}
+  <p><a href="{{ "news/" | relURL }}">All news</a></p>
+
+  <h2 class="section-heading" id="sponsors">Our sponsors</h2>
+  <div class="sponsors">
+    {{ range site.Data.home.sponsors }}
+      {{ $f := printf "images/logos/%s" .file }}
+      {{ if fileExists (printf "static/%s" $f) }}
+        <a href="{{ .url }}"><img src="{{ $f | relURL }}" height="64" style="width:auto" alt="{{ .name }} logo" loading="lazy"></a>
+      {{ else }}
+        <span class="pending">{{ .name }} logo (to copy)</span>
+      {{ end }}
+    {{ end }}
+  </div>
+</main>
+{{ end }}

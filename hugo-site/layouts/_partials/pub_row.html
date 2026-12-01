@@ -1,0 +1,5 @@
+<article class="pub-list-item">
+  <div class="t"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+  <div class="meta">{{ delimit .Params.authors ", " }} ({{ .Date.Format "2006" }}). <em>{{ .Params.publication }}</em>.</div>
+  <div class="lnk">{{ range .Params.links }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
+</article>
