@@ -121,3 +121,4 @@ a:hover { color: var(--color-link-hover); }
   .news-item .prose img { width: 100%; max-width: none; }
   .hero-logo { width: 96px; height: 96px; }
 }
+.sub-heading { font-size: 1.15rem; font-weight: 700; margin: 1.5rem 0 0.75rem; color: var(--color-text-muted); }

@@ -1,0 +1,15 @@
+{{ $href := "" }}
+{{ if isset .Params "profile_url" }}{{ $href = .Params.profile_url | relURL }}{{ else if .Content }}{{ $href = .RelPermalink }}{{ end }}
+<div class="card">
+  {{ if and .Params.photo (fileExists (printf "static/%s" .Params.photo)) }}
+    {{ if $href }}<a href="{{ $href }}">{{ end }}<img class="avatar" src="{{ .Params.photo | relURL }}" width="120" height="120" alt="{{ .Params.photo_alt | default .Title }}" loading="lazy">{{ if $href }}</a>{{ end }}
+  {{ else }}
+    <div class="avatar-blank" aria-hidden="true">{{ range first 2 (split (replaceRE "[^A-Za-z ]" "" .Title) " ") }}{{ substr . 0 1 }}{{ end }}</div>
+  {{ end }}
+  <h3>{{ if $href }}<a href="{{ $href }}">{{ .Title }}</a>{{ else }}{{ .Title }}{{ end }}</h3>
+  <div class="role">{{ .Params.role }}</div>
+  <div class="links">
+    {{ with .Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+    {{ range .Params.links }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+  </div>
+</div>

@@ -14,4 +14,7 @@ links:
 profile_url: "bio/"
 photo: "images/team/mahyar-masoudi.jpg"
 photo_alt: "Mahyar Masoudi"
+build:
+  render: never
+  list: local
 ---

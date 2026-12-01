@@ -1,7 +1,7 @@
 ---
 title: "Bry Thompson"
 role: "MSc, Memorial University"
-user_groups: ["Former Lab Members"]
+user_groups: ["Former Students"]
 weight: 10
 links:
   - name: "LinkedIn"

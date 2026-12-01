@@ -1,8 +1,8 @@
 ---
 title: "Mohammad Rajin Hasan"
-role: "MUCEP Undergraduate Student, Memorial University (2026)"
-user_groups: ["Former Lab Members"]
-weight: 14
+role: "MUCEP Undergraduate Research Assistant (2026)"
+user_groups: ["Former Research Assistants"]
+weight: 20
 photo: "images/team/mohammad-rajin-hasan.jpg"
 photo_alt: "Mohammad Rajin Hasan"
 ---

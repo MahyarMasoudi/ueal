@@ -1,28 +1,17 @@
 {{ define "main" }}
 <a class="skip-link" href="#main">Skip to content</a>
 <main data-pagefind-body id="main" class="wrap">
-  {{ if .IsSection | and (eq .Path "/authors") }}
+  {{ if eq .Path "/authors" }}
   <h1 class="page-title">Team</h1>
-  {{ range slice "Current Lab Members" "Former Lab Members" }}
+  {{ range slice "Current Lab Members" "Former Students" "Former Research Assistants" }}
     {{ $g := . }}
-    <h2 class="section-heading">{{ $g }}</h2>
+    {{ if eq $g "Current Lab Members" }}<h2 class="section-heading">Current Lab Members</h2>{{ end }}
+    {{ if eq $g "Former Students" }}<h2 class="section-heading">Former Lab Members</h2><h3 class="sub-heading">Students</h3>{{ end }}
+    {{ if eq $g "Former Research Assistants" }}<h3 class="sub-heading">Research Assistants</h3>{{ end }}
     <div class="cards">
     {{ range ($.Pages.ByWeight) }}
       {{ if in .Params.user_groups $g }}
-      {{ $href := cond (isset .Params "profile_url") (.Params.profile_url | relURL) .RelPermalink }}
-      <div class="card">
-        {{ if and .Params.photo (fileExists (printf "static/%s" .Params.photo)) }}
-          <a href="{{ $href }}"><img class="avatar" src="{{ .Params.photo | relURL }}" width="120" height="120" alt="{{ .Params.photo_alt | default .Title }}" loading="lazy"></a>
-        {{ else }}
-          <div class="avatar-blank" aria-hidden="true">{{ range first 2 (split (replaceRE "[^A-Za-z ]" "" .Title) " ") }}{{ substr . 0 1 }}{{ end }}</div>
-        {{ end }}
-        <h3><a href="{{ $href }}">{{ .Title }}</a></h3>
-        <div class="role">{{ .Params.role }}</div>
-        <div class="links">
-          {{ with .Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
-          {{ range .Params.links }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
-        </div>
-      </div>
+      {{ partial "member_card.html" . }}
       {{ end }}
     {{ end }}
     </div>

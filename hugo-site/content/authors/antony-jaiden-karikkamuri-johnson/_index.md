@@ -1,7 +1,10 @@
 ---
 title: "Antony Jaiden Karikkamuri Johnson"
-role: "MUCEP Undergraduate Student, Memorial University"
-user_groups: ["Former Lab Members"]
-weight: 15
+role: "MUCEP Undergraduate Research Assistant (2024–2025)"
+user_groups: ["Former Research Assistants"]
+weight: 24
 photo: ""
+build:
+  render: never
+  list: local
 ---

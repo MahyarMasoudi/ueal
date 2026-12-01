@@ -1,7 +1,7 @@
 ---
 title: "Akash Shahi"
 role: "BSc student, Nanyang Technological University"
-user_groups: ["Former Lab Members"]
+user_groups: ["Former Students"]
 weight: 13
 photo: "images/team/akash-shahi.jpg"
 photo_alt: "Akash Shahi"
