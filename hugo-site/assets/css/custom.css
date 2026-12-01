@@ -122,3 +122,4 @@ a:hover { color: var(--color-link-hover); }
   .hero-logo { width: 96px; height: 96px; }
 }
 .sub-heading { font-size: 1.15rem; font-weight: 700; margin: 1.5rem 0 0.75rem; color: var(--color-text-muted); }
+.map-embed { clear: both; margin-top: 2rem; }

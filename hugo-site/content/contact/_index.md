@@ -2,6 +2,8 @@
 title: "Contact"
 ---
 
+<img src="{{< staticrel "images/logos/lab-logo.png" >}}" width="158" height="240" alt="Urban Ecology &amp; Analytics Lab logo" style="float:right;margin:0 0 1rem 1.5rem;max-width:30%;height:auto">
+
 **Urban Ecology & Analytics Lab**\
 Department of Geography, Memorial University\
 St. John's, NL A1B 3X9, Canada
