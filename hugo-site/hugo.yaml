@@ -1,4 +1,4 @@
-baseURL: "https://mahyarmasoudi.github.io/ueal/"  # MUST end with slash
+baseURL: "https://ueal.ca/"  # MUST end with slash
 title: "Urban Ecology & Analytics Lab"
 languageCode: en-ca
 enableRobotsTXT: true

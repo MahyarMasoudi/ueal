@@ -3,7 +3,7 @@
 This guide is for the Urban Ecology & Analytics Lab site. Read it before each change.
 
 The site is built with Hugo and the Hugo Blox theme. It is published with GitHub Pages at
-https://mahyarmasoudi.github.io/ueal/. Every push to `main` rebuilds and publishes the site.
+https://ueal.ca/ (custom domain; the old address https://mahyarmasoudi.github.io/ueal/ redirects there). Every push to `main` rebuilds and publishes the site.
 Check the **Actions** tab after each push.
 
 ## Rules for this repository
@@ -104,7 +104,7 @@ npm ci
 hugo server
 ```
 
-Open http://localhost:1313/ueal/. Hugo 0.148.2 extended or newer is needed.
+Open http://localhost:1313/. Hugo 0.148.2 extended or newer is needed.
 
 ## Things the build uses
 
