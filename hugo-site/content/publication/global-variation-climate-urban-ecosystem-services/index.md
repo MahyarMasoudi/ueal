@@ -8,5 +8,7 @@ doi: "10.3390/su11226200"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.3390/su11226200"
+  - name: PDF
+    url: "files/global-variation-climate-urban-ecosystem-services.pdf"
 tags: ["ecosystem services"]
 ---

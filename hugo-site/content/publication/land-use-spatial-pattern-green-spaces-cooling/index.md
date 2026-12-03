@@ -8,5 +8,7 @@ doi: "10.1016/j.uclim.2020.100743"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1016/j.uclim.2020.100743"
+  - name: PDF
+    url: "files/land-use-spatial-pattern-green-spaces-cooling.pdf"
 tags: ["urban heat", "spatial pattern"]
 ---

@@ -8,5 +8,7 @@ doi: "10.1139/er-2025-0104"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1139/er-2025-0104"
+  - name: PDF
+    url: "files/green-blue-infrastructure-temperature-mitigation-canada.pdf"
 tags: ["green and blue infrastructure", "urban heat"]
 ---

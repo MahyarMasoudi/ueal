@@ -8,5 +8,7 @@ doi: "10.1016/j.scs.2025.106337"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1016/j.scs.2025.106337"
+  - name: PDF
+    url: "files/decision-support-tool-cooling-singapore.pdf"
 tags: ["urban heat", "ecosystem services"]
 ---

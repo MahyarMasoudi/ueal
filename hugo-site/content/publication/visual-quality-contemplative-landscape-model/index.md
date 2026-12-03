@@ -8,5 +8,7 @@ doi: "10.3390/rs12213517"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.3390/rs12213517"
+  - name: PDF
+    url: "files/visual-quality-contemplative-landscape-model.pdf"
 tags: ["well-being", "remote sensing"]
 ---

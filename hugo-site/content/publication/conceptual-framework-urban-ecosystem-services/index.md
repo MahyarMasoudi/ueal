@@ -8,5 +8,7 @@ doi: "10.1016/j.landurbplan.2020.103837"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1016/j.landurbplan.2020.103837"
+  - name: PDF
+    url: "files/conceptual-framework-urban-ecosystem-services.pdf"
 tags: ["ecosystem services"]
 ---

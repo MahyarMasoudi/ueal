@@ -8,6 +8,8 @@ doi: "10.3389/fenvs.2021.610155"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.3389/fenvs.2021.610155"
+  - name: PDF
+    url: "files/nature-based-solutions-forest-town.pdf"
   - name: Open Access
     url: "https://www.research-collection.ethz.ch/handle/20.500.11850/487124"
 tags: ["ecosystem services", "nature-based solutions"]

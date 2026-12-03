@@ -36,7 +36,7 @@
           data-bib="@article{ {{- replace .File.ContentBaseName "-" "_" -}}, title={ {{- .Title -}} }, author={ {{- delimit (complement (slice "et al.") .Params.authors) " and " -}} }, journal={ {{- index (split .Params.publication ",") 0 -}} }, year={ {{- .Date.Format "2006" -}} }, doi={ {{- .Params.doi -}} } }">
           <div class="t"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
           <div class="meta">{{ delimit .Params.authors ", " }} ({{ .Date.Format "2006" }}). <em>{{ .Params.publication }}</em>.</div>
-          <div class="lnk">{{ range .Params.links }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
+          <div class="lnk">{{ range .Params.links }}<a href="{{ if hasPrefix .url "files/" }}{{ .url | relURL }}{{ else }}{{ .url }}{{ end }}">{{ .name }}</a>{{ end }}</div>
         </article>
       {{ end }}
       </div>

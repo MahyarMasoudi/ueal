@@ -8,5 +8,7 @@ doi: "10.6084/m9.figshare.13339055.v2"
 links:
   - name: figshare
     url: "https://doi.org/10.6084/m9.figshare.13339055.v2"
+  - name: PDF
+    url: "files/ncs2020-r-package.pdf"
 tags: ["ecosystem services", "software"]
 ---

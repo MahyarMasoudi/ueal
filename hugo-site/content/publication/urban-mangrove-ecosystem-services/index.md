@@ -8,5 +8,7 @@ doi: "10.1016/j.ecolind.2020.107042"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1016/j.ecolind.2020.107042"
+  - name: PDF
+    url: "files/urban-mangrove-ecosystem-services.pdf"
 tags: ["ecosystem services"]
 ---

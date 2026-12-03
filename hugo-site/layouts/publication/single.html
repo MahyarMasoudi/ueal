@@ -7,7 +7,7 @@
     {{ delimit .Params.authors ", " }} ({{ .Date.Format "2006" }}). {{ .Title }}. <em>{{ .Params.publication }}</em>.
     {{ with .Params.doi }}<a href="https://doi.org/{{ . }}">https://doi.org/{{ . }}</a>{{ end }}
   </div>
-  <p class="lnk">{{ range .Params.links }}<a class="tab-btn" href="{{ .url }}">{{ .name }}</a> {{ end }}</p>
+  <p class="lnk">{{ range .Params.links }}<a class="tab-btn" href="{{ if hasPrefix .url "files/" }}{{ .url | relURL }}{{ else }}{{ .url }}{{ end }}">{{ .name }}</a> {{ end }}</p>
   <div class="prose">{{ .Content }}</div>
   {{ partial "related_finder.html" . }}
 </main>

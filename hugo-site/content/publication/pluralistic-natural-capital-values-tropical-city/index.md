@@ -8,5 +8,7 @@ doi: "10.1016/j.ecoser.2025.101774"
 links:
   - name: Publisher's Version
     url: "https://doi.org/10.1016/j.ecoser.2025.101774"
+  - name: PDF
+    url: "files/pluralistic-natural-capital-values-tropical-city.pdf"
 tags: ["ecosystem services", "natural capital"]
 ---
