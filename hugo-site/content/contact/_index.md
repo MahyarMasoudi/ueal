@@ -13,5 +13,5 @@ St. John's, NL A1B 3X9, Canada
 **Email:** [mahyar.masoudi@mun.ca](mailto:mahyar.masoudi@mun.ca)
 
 <div class="map-embed">
-<iframe title="Map: Science Building, Memorial University, St. John's, NL" src="https://www.google.com/maps?q=Science+Building,+Memorial+University+of+Newfoundland,+St.+John%27s,+NL,+Canada&output=embed" width="800" height="400" style="border:0;width:100%;height:400px;border-radius:8px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<iframe title="Map: Science Building, Memorial University, St. John's, NL" src="https://www.google.com/maps?q=Science+Building,+Memorial+University+of+Newfoundland,+St.+John%27s,+NL,+Canada&ll=47.5723,-52.7325856&z=18&t=k&output=embed" width="800" height="400" style="border:0;width:100%;height:400px;border-radius:8px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </div>
