@@ -1,6 +1,6 @@
 ---
 title: "Parsa Esmkhani"
-role: "Research Assistant (2026)"
+role: "Research Assistant"
 user_groups: ["Current Lab Members"]
 weight: 5
 photo: "images/team/parsa-esmkhani.jpg"

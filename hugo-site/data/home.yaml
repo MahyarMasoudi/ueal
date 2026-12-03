@@ -1,20 +1,18 @@
-# Homepage text. "intro" was approved in the intake form (2026-12-01).
-# "mission" and "culture" are copied word for word from the old Wix homepage (2026-12-01).
-# SSHRC logo: approved in principle; add it here once Mahyar supplies the logo file.
-intro: The Urban Ecology & Analytics Lab is in the Department of Geography at Memorial University in St. John's, Newfoundland and Labrador. Led by Dr. Mahyar Masoudi, the lab studies how green and blue infrastructure can make cities cooler, healthier, more resilient and more equitable. It pays special attention to small and medium-sized cities, which research often overlooks. The lab uses remote sensing, GIS, spatial statistics and machine learning to produce evidence that planners and policy makers can use.
-mission: 'While the dual forces of urbanization and climate change are increasingly pressuring infrastructure and people’s well-being in cities worldwide—through impacts such as elevated temperatures, air pollution, and flooding—we at the Urban Ecology & Analytics Lab, led by Dr. Mahyar Masoudi, believe that much of today’s urban vulnerability stems from how cities have been built in the past. We also believe that a better future is possible through the generation of robust, evidence-based knowledge to inform urban policy-making, planning, and design. We envision future cities that are sustainable, liveable, resilient, and equitable—places where people do not merely survive environmental challenges, but thrive in healthy urban environments.
+# Homepage text.
+# "intro" and "mission" replaced with Mahyar's text (2026-12-03). "culture" is from the old Wix homepage.
+intro: "Based in the Department of Geography at Memorial University in St. John's, Newfoundland and Labrador, Canada, the Urban Ecology & Analytics Lab studies how we can make cities healthier, more resilient, sustainable, and equitable."
+mission: |-
+  Urbanization and climate change are increasingly pressuring infrastructure and people's well-being in cities worldwide through impacts such as elevated temperatures, air pollution, and flooding. We at the lab, led by Dr. Mahyar Masoudi, believe that much of today's urban vulnerability stems from how cities have been, and continue to be, built.
 
+  We also believe that a better future is possible through the generation of robust, evidence-based knowledge to inform urban policy-making, planning, and design. We envision future cities that are sustainable, liveable, resilient, and equitable—places where people do not merely survive environmental challenges, but thrive in healthy urban environments.
 
-  To realize this vision, we study cities through the lenses of urban ecology and complex systems theory, viewing them as complex, adaptive social–ecological–technological systems. Our work examines how interactions among these components shape spatial patterns and, in turn, influence environmental, ecological, and well-being outcomes.
+  To realize this vision, we study cities through the lenses of urban ecology and complex systems theory, viewing them as complex, adaptive social–ecological–technological systems. Our work examines how interactions among their social, ecological, and technological components shape spatial patterns and, in turn, influence environmental, ecological, and well-being outcomes.
 
+  To examine these interactions, we employ remote sensing, GIS, GeoAI, spatial and causal statistics, and process-based and hybrid modelling approaches, with the broader goal of producing generalizable knowledge that is transferable across diverse urban contexts.
 
-  Our research places particular emphasis on the role of green and blue infrastructure and the benefits they provide, as well as small and medium-sized cities to address the current bias toward large cities.
+  Our research places particular emphasis on green and blue infrastructure and its associated benefits and disservices. We also focus on small and medium-sized cities to address the current research bias toward large cities.
 
-
-  To examine these dynamics, we employ spatially explicit methods—including remote sensing, GIS, and spatial statistics—alongside hybrid modelling approaches that integrate process-based understanding with machine learning and deep learning, with the broader goal of producing generalizable knowledge transferable across diverse urban contexts.
-
-
-  If you share our belief that cities can—and must—be transformed, and if the lab values outlined below resonate with you, we encourage you to reach out and explore opportunities to work with us.'
+  If you share our belief that cities can—and must—be transformed, and if the lab values outlined below resonate with you, we encourage you to reach out and explore opportunities to work with us.
 culture:
 - title: 1. Lifelong Learning and Resilience
   text: We are committed to lifelong learning and embrace challenges, setbacks, and uncertainty as integral parts of the research process, viewing them as opportunities for growth, reflection, and deeper understanding.
@@ -35,12 +33,12 @@ culture:
 - title: 9. Reflection and Adaptation
   text: As scientists, we remain open to revising our views as new evidence emerges. The same reflective and critical mindset applies to our guiding principles, which are co-developed and continuously refined as we move forward.
 sponsors:
-- name: Zulip
-  url: https://zulip.com
-  file: zulip.png
 - name: Memorial University
   url: https://www.mun.ca
   file: memorial-university.png
 - name: NSERC
   url: https://www.nserc-crsng.gc.ca
   file: nserc.png
+- name: Zulip
+  url: https://zulip.com
+  file: zulip.png
