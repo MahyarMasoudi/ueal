@@ -3,6 +3,7 @@ title: "Taurai Chigovanyika"
 role: "PhD Student, Memorial University"
 user_groups: ["Current Lab Members"]
 weight: 3
+email: "tchigovanyika@mun.ca"
 links:
   - name: "LinkedIn"
     url: "https://www.linkedin.com/in/taurai-chigovanyika-958177225/"
